@@ -1,1 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Trophic Levels Basics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+
+    <h1>Trophic Levels Basics</h1>
+
+    <section class="definitions">
+      <h2>Key Vocabulary</h2>
+      <ul>
+        <li><strong>Producers (Autotrophs):</strong> Make their own organic molecules.</li>
+        <li><strong>Consumers (Heterotrophs):</strong> Get organic molecules by eating other organisms.</li>
+        <li><strong>Food Chain:</strong> A linear sequence of organisms through which energy and nutrients pass.</li>
+        <li><strong>Trophic Level:</strong> The position an organism occupies in a food chain based on energy transfer.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Activity 1: Put the Trophic Levels in Order</h2>
+      <p>Drag the boxes into the correct order.</p>
+
+      <!-- TOP BANK -->
+      <div class="drag-bank" id="levelBank">
+        <div class="draggable" draggable="true">Secondary Consumer</div>
+        <div class="draggable" draggable="true">Producer</div>
+        <div class="draggable" draggable="true">Tertiary Consumer</div>
+        <div class="draggable" draggable="true">Primary Consumer</div>
+      </div>
+
+      <!-- DROP ZONE -->
+      <div class="drop-zone" id="levelOrder">
+        <p class="hint">Drop order here →</p>
+      </div>
+
+      <button class="btn" onclick="checkOrder()">Check Answer</button>
+      <p id="orderFeedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Activity 2: Place Each Organism in the Correct Trophic Level</h2>
+
+      <div class="drag-bank">
+        <div class="draggable" draggable="true" data-answer="producer">🌱 Grass</div>
+        <div class="draggable" draggable="true" data-answer="primary">🐇 Rabbit</div>
+        <div class="draggable" draggable="true" data-answer="secondary">🐍 Snake</div>
+        <div class="draggable" draggable="true" data-answer="tertiary">🦅 Hawk</div>
+      </div>
+
+      <div class="organism-zones">
+        <div class="zone" data-zone="producer">Producer</div>
+        <div class="zone" data-zone="primary">Primary Consumer</div>
+        <div class="zone" data-zone="secondary">Secondary Consumer</div>
+        <div class="zone" data-zone="tertiary">Tertiary Consumer</div>
+      </div>
+
+      <button class="btn" onclick="checkOrganisms()">Check Answer</button>
+      <p id="organismFeedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
