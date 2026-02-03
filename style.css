@@ -1,1 +1,100 @@
+/* Canva-friendly reset */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7f6;
+  padding: 16px;
+  margin: 0;
+  overflow-x: hidden; /* prevents sideways scroll in embeds */
+}
+
+h1, h2 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* Keep text readable inside narrow embeds */
+.definitions ul {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 18px;
+}
+
+/* Banks and draggable pieces */
+.drag-bank {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.draggable {
+  background: #dfe6e9;
+  padding: 12px 14px;     /* slightly larger for embedded use */
+  border-radius: 10px;
+  cursor: grab;
+  user-select: none;
+  font-weight: 600;
+  min-width: 150px;       /* helps touchpads */
+  text-align: center;
+}
+
+.draggable:active {
+  cursor: grabbing;
+}
+
+/* Drop zone for Activity 1 */
+.drop-zone {
+  min-height: 70px;
+  background: #ffffff;
+  border: 2px dashed #aaa;
+  padding: 12px;
+  margin: 10px auto;
+  width: min(650px, 100%);  /* responsive instead of hard max-width */
+  border-radius: 10px;
+}
+
+/* Zones for Activity 2 */
+.organism-zones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: min(650px, 100%);
+  margin: 0 auto;
+}
+
+.zone {
+  background: #ffffff;
+  border: 2px dashed #aaa;
+  padding: 15px;
+  text-align: center;
+  min-height: 70px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Buttons */
+button {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+/* Mobile/narrow iframe adjustments */
+@media (max-width: 520px) {
+  .organism-zones {
+    grid-template-columns: 1fr;
+  }
+  .draggable {
 
